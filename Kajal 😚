@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Kajal ❤️</title>
+<style>
+body{
+ margin:0;min-height:100vh;display:grid;place-items:center;
+ background:linear-gradient(135deg,#ffb6cf,#e8b5ff);
+ font-family:Georgia,serif;padding:18px;
+}
+.card{
+ background:#fff9fc;border-radius:28px;padding:30px 22px;
+ text-align:center;max-width:390px;width:100%;
+ box-shadow:0 10px 40px #963b6555;color:#873454;
+}
+h1{color:#ce397b;font-size:40px}
+.infinity{font-size:75px;color:#d7478a}
+button{
+ background:#d7478a;color:white;border:0;
+ padding:14px 24px;border-radius:30px;
+ font-size:16px;margin:12px;cursor:pointer;
+}
+#letter,#final{display:none;line-height:1.8;
+ background:#ffedf5;padding:15px;border-radius:18px;margin-top:15px}
+.heart{font-size:38px;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="heart">❤️</div>
+<h1>Kajal</h1>
+<h3>My Puggu 🥹💕</h3>
+<div class="infinity">∞</div>
+<p>In a world full of people, my heart found someone special.</p>
+<p>And that someone is YOU. ❤️</p>
+
+<button onclick="document.getElementById('letter').style.display='block'">
+Open My Heart 💌
+</button>
+
+<div id="letter">
+<h2>Dear Puggu ❤️</h2>
+<p>You are more precious to me than words can ever explain.</p>
+<p>I want to see you smile, listen to your stories, support your dreams and make countless beautiful memories with you.</p>
+<p>I don't promise perfection. I promise genuine love, respect, care and effort.</p>
+<p>Every ordinary day becomes special when you are a part of it.</p>
+<button onclick="document.getElementById('final').style.display='block'">
+One Last Surprise 🥺
+</button>
+</div>
+
+<div id="final">
+<h2>I LOVE YOU KAJAL ❤️</h2>
+<div style="font-size:40px">∞ 💗 ∞</div>
+<p>Forever my favourite person!</p>
+<h3>Made by Mritunjay</h3>
+<h2>Your Suar 🐷❤️</h2>
+</div>
+</div>
+</body>
+</html>
