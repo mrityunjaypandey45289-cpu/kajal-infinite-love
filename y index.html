@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160b20">
+<title>My Puggu, My Universe 💗</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#100817;color:#fff0f7;
+ font-family:Georgia,serif;min-height:100vh;
+ overflow-x:hidden;
+}
+#bg{
+ position:fixed;inset:0;z-index:-2;
+ background:
+ radial-gradient(circle at 50% 15%,#71304f 0%,transparent 42%),
+ radial-gradient(circle at 10% 80%,#402052 0%,transparent 40%),
+ linear-gradient(145deg,#100817,#211027,#100817);
+}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.star{
+ position:absolute;width:3px;height:3px;
+ background:#ffe4ed;border-radius:50%;
+ box-shadow:0 0 10px #fff;
+ animation:twinkle 2s infinite alternate;
+}
+@keyframes twinkle{to{opacity:.15;transform:scale(.4)}}
+.screen{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;padding:25px 16px;
+}
+.card{
+ width:100%;max-width:440px;text-align:center;
+ padding:32px 22px;border-radius:28px;
+ border:1px solid #e7a5c566;
+ background:linear-gradient(145deg,#35172deF,#180e21f5);
+ box-shadow:0 0 45px #f75d9b22,0 20px 55px #0007;
+}
+.top{
+ font:10px Arial;letter-spacing:3px;color:#e9aec9;
+}
+h1{
+ color:#ffd8e8;font-size:48px;margin:20px 0 8px;
+ text-shadow:0 0 25px #ff70ae;
+}
+h2{color:#ffb8d3}
+.subtitle{color:#eeb0ca;font-size:19px}
+.infinity{
+ font-size:88px;color:#ff9bc3;
+ text-shadow:0 0 30px #fa579c;
+ animation:glow 2.5s infinite alternate;
+ margin:10px;
+}
+@keyframes glow{
+ to{transform:scale(1.1);filter:brightness(1.4)}
+}
+p{font-size:16px;line-height:1.85;color:#f4dce8}
+button{
+ border:1px solid #ffc1d8;
+ border-radius:30px;padding:14px 21px;
+ background:linear-gradient(135deg,#ef609e,#a52d69);
+ color:white;font-size:15px;margin:10px 3px;
+ box-shadow:0 5px 22px #e9569455;
+ cursor:pointer;
+}
+button:active{transform:scale(.96)}
+.music{
+ position:fixed;top:13px;right:12px;
+ z-index:10;background:#352039;border:1px solid #e8a5c6;
+ padding:10px 14px;font-size:12px;
+}
+.hidden{display:none!important}
+.divider{height:1px;width:65px;background:#e7a5c5;margin:22px auto}
+.envelope{font-size:65px;animation:bounce 2s infinite}
+@keyframes bounce{50%{transform:translateY(-9px)}}
+.letter{
+ background:#fff0f5;color:#653049;
+ padding:22px 17px;border-radius:18px;
+ line-height:1.8;text-align:left;
+ animation:appear .7s ease;
+}
+.letter p{color:#653049;margin:13px 0;font-size:15px}
+.letter h2{text-align:center;color:#b1326c;margin-bottom:12px}
+@keyframes appear{
+ from{opacity:0;transform:translateY(15px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.reasons{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:10px;margin:20px 0;
+}
+.reason{
+ background:#ffffff0c;border:1px solid #e8a6c455;
+ border-radius:16px;padding:16px 8px;
+ font-size:14px;line-height:1.6;
+}
+.reason span{display:block;font-size:27px;margin-bottom:7px}
+#reasonText{min-height:75px;margin:22px 0;color:#ffd5e6}
+.rose{font-size:42px;margin:12px}
+.signature{color:#e8aac5;font-size:14px;margin-top:22px}
+.floating{
+ position:fixed;bottom:-40px;z-index:5;
+ pointer-events:none;animation:rise 7s linear forwards;
+}
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.footer{font:11px Arial;color:#c99ab1;margin-top:23px}
+</style>
+</head>
+
+<body>
+<div id="bg"></div>
+<div id="stars"></div>
+
+<button class="music" id="musicBtn" onclick="toggleMusic()">
+🎵 Music OFF
+</button>
+
+<!-- FIRST PAGE -->
+<section class="screen" id="home">
+<div class="card">
+ <div class="top">✨ A SECRET LITTLE WORLD ✨</div>
+ <div class="rose">🌹🦋🌹</div>
+ <h1>Kajal</h1>
+ <div class="subtitle">My Puggu 🥹💗</div>
+ <div class="divider"></div>
+ <div class="infinity">∞</div>
+ <p>
+  Somewhere in this beautiful universe,<br>
+  there is one person who makes<br>
+  my world magical. 🌙✨
+ </p>
+ <p style="color:#ffb8d5;margin-top:13px">
+  And that person is YOU! 🫵🏻❤️
+ </p>
+ <button onclick="go('welcome')">Enter My Universe 💫</button>
+ <div class="footer">Made for one very special person 💌</div>
+</div>
+</section>
+
+<!-- WELCOME -->
+<section class="screen hidden" id="welcome">
+<div class="card">
+ <div class="top">CHAPTER 01 · MY LITTLE WORLD</div>
+ <div class="rose">🧸💗</div>
+ <h1 style="font-size:40px">Hey Puggu!</h1>
+ <p style="margin:20px 0">
+  Guess what? 🙈<br><br>
+  Someone spent time making this little
+  universe just for you. 🌌
+ </p>
+ <h2>You are loved, Kajal! 🥰</h2>
+ <button onclick="go('letterPage')">Open Your Letter 💌</button>
+</div>
+</section>
+
+<!-- LOVE LETTER -->
+<section class="screen hidden" id="letterPage">
+<div class="card">
+ <div class="top">CHAPTER 02 · FROM MY HEART</div>
+ <div class="envelope">💌</div>
+ <div class="letter">
+  <h2>Dear Puggu 🥹❤️</h2>
+  <p>
+   I don't know how to put every feeling into words,
+   but I want you to know how special you are to me.
+  </p>
+  <p>
+   Your little talks, your laughter, your silly
+   moments and even the smallest things about you
+   make my days more beautiful. 🌷
+  </p>
+  <p>
+   I want to support your dreams, celebrate your
+   happiness, listen to your stories and be someone
+   you can always count on.
+  </p>
+  <p>
+   I cannot promise a perfect life, but I can promise
+   genuine care, respect, honesty and effort. 💗
+  </p>
+  <p style="text-align:center;color:#b12f6a;font-weight:bold">
+   My love has no finish line. ∞
+  </p>
+  <p style="text-align:center;font-size:25px">🫶🏻🌹💗</p>
+ </div>
+ <button onclick="go('reasons')">A Few More Things 🥺</button>
+</div>
+</section>
+
+<!-- REASONS -->
+<section class="screen hidden" id="reasons">
+<div class="card">
+ <div class="top">CHAPTER 03 · LITTLE REASONS</div>
+ <h2 style="font-size:30px;margin:22px 0">Why You're Special 💕</h2>
+ <div class="reasons">
+  <div class="reason"><span>🌷</span>Your beautiful presence</div>
+  <div class="reason"><span>🦋</span>Your little uniqueness</div>
+  <div class="reason"><span>🥰</span>Your sweet moments</div>
+  <div class="reason"><span>✨</span>Your lovely personality</div>
+ </div>
+ <p>And there are a million more reasons! 💗</p>
+ <div class="divider"></div>
+ <div id="reasonText">Tap below for another little message. 🥹</div>
+ <button onclick="nextReason()">One More Reason 💞</button>
+ <br>
+ <button onclick="go('final')" style="background:#40213f">Final Surprise 🎁</button>
+</div>
+</section>
+
+<!-- FINAL -->
+<section class="screen hidden" id="final">
+<div class="card">
+ <div class="top">CHAPTER 04 · FOREVER & BEYOND</div>
+ <div style="font-size:65px;margin:15px">💝</div>
+ <h1 style="font-size:42px">I LOVE YOU</h1>
+ <h2 style="font-size:29px">Kajal (Puggu) 💗</h2>
+ <div class="infinity">∞</div>
+ <p>
+  You are a beautiful part of my story.<br>
+  I hope to make many more memories<br>
+  with you. 🌹
+ </p>
+ <div class="divider"></div>
+ <p style="color:#ffbdd6">With lots and lots of love,</p>
+ <h1 style="font-size:37px">Mritunjay</h1>
+ <h2>Your Suar 🐷❤️</h2>
+ <div class="rose">🌹🧸💗🦋</div>
+ <p style="font-size:13px">
+  One little website. Infinite feelings. ♾️
+ </p>
+ <button onclick="celebrate()">Send More Love 💗</button>
+ <div class="footer">You are my favourite notification! 📱💕</div>
+</div>
+</section>
+
+<script>
+// Starry background
+for(let i=0;i<100;i++){
+ let s=document.createElement('span');
+ s.className='star';
+ s.style.left=Math.random()*100+'%';
+ s.style.top=Math.random()*100+'%';
+ s.style.animationDelay=Math.random()*3+'s';
+ s.style.opacity=Math.random();
+ document.getElementById('stars').appendChild(s);
+}
+
+// Navigation
+function go(id){
+ document.querySelectorAll('.screen').forEach(
+ x=>x.classList.add('hidden')
+ );
+ document.getElementById(id).classList.remove('hidden');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// Little messages
+const messages=[
+ "Your happiness matters to me. 🥹💗",
+ "I appreciate the little things about you. 🌷",
+ "Your dreams deserve to shine. ✨",
+ "You make ordinary moments memorable. 🦋",
+ "I am grateful for you. ❤️",
+ "You are wonderfully, uniquely YOU. 🧸",
+ "There's always a reason to care more. ∞",
+ "Never forget how precious you are. 💝"
+];
+let index=0;
+function nextReason(){
+ document.getElementById('reasonText').textContent=messages[index];
+ index=(index+1)%messages.length;
+}
+
+// Floating emojis
+function createFloat(){
+ let f=document.createElement('div');
+ f.className='floating';
+ f.textContent=['💗','💕','❤️','🌹','✨','🦋','💞'][Math.floor(Math.random()*7)];
+ f.style.left=Math.random()*100+'vw';
+ f.style.fontSize=(18+Math.random()*20)+'px';
+ document.body.appendChild(f);
+ setTimeout(()=>f.remove(),7000);
+}
+setInterval(createFloat,850);
+function celebrate(){
+ for(let i=0;i<45;i++)setTimeout(createFloat,i*65);
+}
+
+// Original soft instrumental tones
+let audio=null,playing=false,timer=null,step=0;
+const notes=[261.63,329.63,392,440,392,329.63,293.66,349.23];
+function playNote(){
+ if(!audio||!playing)return;
+ let osc=audio.createOscillator();
+ let gain=audio.createGain();
+ osc.type='sine';
+ osc.frequency.value=notes[step++%notes.length];
+ gain.gain.setValueAtTime(.0001,audio.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.035,audio.currentTime+.15);
+ gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+1);
+ osc.connect(gain);gain.connect(audio.destination);
+ osc.start();osc.stop(audio.currentTime+1.05);
+}
+async function toggleMusic(){
+ try{
+  if(!audio)audio=new(window.AudioContext||window.webkitAudioContext)();
+  if(audio.state==='suspended')await audio.resume();
+  playing=!playing;
+  document.getElementById('musicBtn').textContent=
+   playing?'🎵 Music ON':'🎵 Music OFF';
+  if(playing){
+   playNote();
+   timer=setInterval(playNote,650);
+  }else clearInterval(timer);
+ }catch(e){
+  document.getElementById('musicBtn').textContent='Sound unavailable';
+ }
+}
+</script>
+</body>
+</html>
